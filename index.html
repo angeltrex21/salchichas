@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Perros Salchicha</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+
+            /* Fondo animado */
+            background: linear-gradient(-45deg, #ff9a9e, #f6d365, #fbc2eb, #a18cd1);
+            background-size: 400% 400%;
+            animation: fondoAnimado 10s ease infinite;
+        }
+
+        @keyframes fondoAnimado {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        nav {
+            text-align: center;
+            padding: 10px;
+            background-color: rgba(0,0,0,0.4);
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        iframe {
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐶 Perros Salchicha</h1>
+    <p>Los más adorables del mundo</p>
+</header>
+
+<nav>
+    <a href="#info">Información</a>
+    <a href="#video">Video</a>
+</nav>
+
+<section id="info">
+    <h2>¿Qué son?</h2>
+    <p>
+        El perro salchicha es una raza pequeña con cuerpo largo y patas cortas.
+    </p>
+
+    <img src="img/nala.jfif">
+</section>
+
+<section id="galeria">
+    <h2>Galeria de fotos De nala </h2>
+    <div class="galeria">
+        <img src="img/1.jfif" alt="">
+        <img src="img/2.jfif" alt="">
+        <img src="img/3.jfif" alt="">
+        <img src="img/4.jfif" alt="">
+        <img src="img/5.jfif" alt="">
+
+    </div>
+</section>
+
+<section id="video">
+    <h2>🎥 Video de perros salchicha</h2>
+    <video width="400" controls>
+    <source src="img/naaa.mp4" type="video/mp4">
+    Tu navegador no soporta video.
+</video>
+</section>
+
+<footer>
+    <p>© 2026 Página divertida de perritos 🐕</p>
+</footer>
+
+</body>
+</html>
